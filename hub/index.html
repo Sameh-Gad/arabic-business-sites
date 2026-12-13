@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أعمال ونماذج — سامح جاد</title>
+<meta name="description" content="نماذج مواقع جاهزة للأعمال الصغيرة، قوالب للبيع، ومشاريع شغّالة — كل رابط هنا مفتوح ومتأكد منه.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#101214; --panel:#191d20; --panel-2:#1f2427; --line:#2b3134;
+  --ink:#f2f4f0; --muted:#a7b0b4; --lime:#c8f24a; --lime-ink:#0d0f11;
+  --r:14px; --pad:20px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Cairo",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+  line-height:1.7;
+}
+.wrap{width:min(1080px,100% - var(--pad)*2);margin-inline:auto}
+.skip{position:fixed;inset-block-start:-100px;inset-inline-start:16px;z-index:99;background:var(--lime);color:var(--lime-ink);padding:.7rem 1.1rem;border-radius:8px;font-weight:700;text-decoration:none}
+.skip:focus{inset-block-start:12px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:8px}
+
+.top{padding-block:clamp(36px,7vw,64px) clamp(24px,4vw,36px)}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.6rem;margin:0 0 .9rem;
+  font-size:.8rem;font-weight:700;letter-spacing:.08em;color:var(--lime);
+}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--lime)}
+h1{font-size:clamp(1.7rem,5.4vw,2.6rem);line-height:1.25;margin:0 0 .7rem;font-weight:900}
+.lede{margin:0;max-width:56ch;color:var(--muted);font-size:clamp(.95rem,1.6vw,1.05rem)}
+
+.sec{padding-block:clamp(24px,4vw,40px)}
+.sec + .sec{border-block-start:1px solid var(--line)}
+.sec__head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin-block-end:1.2rem}
+h2{font-size:clamp(1.1rem,2.6vw,1.35rem);margin:0;font-weight:800}
+.sec__note{font-size:.82rem;color:var(--muted)}
+
+.cards{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:1fr}
+@media (min-width:640px){ .cards{grid-template-columns:1fr 1fr} }
+@media (min-width:960px){ .cards{grid-template-columns:1fr 1fr 1fr} }
+
+.card{
+  display:flex;flex-direction:column;gap:.35rem;height:100%;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  padding:18px 18px 16px;text-decoration:none;color:var(--ink);
+  transition:border-color .18s ease,transform .18s ease,background-color .18s ease;
+}
+.card:hover,.card:focus-visible{border-color:var(--lime);transform:translateY(-2px);background:var(--panel-2)}
+.card__name{font-size:1.02rem;font-weight:800;margin:0;line-height:1.4}
+.card__desc{font-size:.87rem;color:var(--muted);margin:0;flex:1}
+.card__go{
+  display:inline-flex;align-items:center;gap:.4rem;margin-block-start:.5rem;
+  font-size:.8rem;font-weight:700;color:var(--lime);
+}
+.card__go span[aria-hidden]{font-size:.9rem}
+.tag{
+  display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.04em;
+  background:rgba(200,242,74,.12);color:var(--lime);
+  border:1px solid rgba(200,242,74,.35);border-radius:5px;padding:.15rem .5rem;
+  margin-block-end:.35rem;align-self:flex-start;
+}
+
+.ftr{padding-block:clamp(28px,5vw,44px) clamp(36px,6vw,56px);border-block-start:1px solid var(--line);margin-block-start:clamp(20px,4vw,32px)}
+.ftr p{margin:0;font-size:.82rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="top wrap">
+  <p class="eyebrow">أعمال ونماذج</p>
+  <h1>كل اللي شغّال عندي في مكان واحد</h1>
+  <p class="lede">نماذج مواقع جاهزة للأعمال الصغيرة، قوالب للبيع، ومشاريع كاملة. كل رابط في الصفحة دي مفتوح ومتأكد منه، ومفيش رابط تجريبي أو ناقص.</p>
+</header>
+
+<main id="main" class="wrap">
+
+  <section class="sec" aria-labelledby="s-demo">
+    <div class="sec__head">
+      <h2 id="s-demo">ديمو للعملاء</h2>
+      <span class="sec__note">٥ نماذج</span>
+    </div>
+    <ul class="cards">
+      <li>
+        <a class="card" href="tommys/">
+          <span class="tag">مطعم</span>
+          <p class="card__name">Tommy’s House of Taste</p>
+          <p class="card__desc">فراخ مقرمشة وساندويتشات ومأكولات بحرية — طنطا. الصفحة باسم النشاط ورقمه.</p>
+          <span class="card__go">افتح النموذج <span aria-hidden="true">←</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="card" href="barghout/">
+          <span class="tag">مشويات</span>
+          <p class="card__name">Barghout Grill</p>
+          <p class="card__desc">مشاوي على الفحم وأكل بيتي — طنطا. منيو بتبويبات وصور وزر طلب على واتساب.</p>
+          <span class="card__go">افتح النموذج <span aria-hidden="true">←</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="card" href="maxgym/">
+          <span class="tag">جيم</span>
+          <p class="card__name">Max Gym</p>
+          <p class="card__desc">جيم ولياقة — طنطا. جدول كلاسات بالأيام، مدربين، وخطط اشتراك.</p>
+          <span class="card__go">افتح النموذج <span aria-hidden="true">←</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="card" href="kantami/">
+          <span class="tag">مطعم</span>
+          <p class="card__name">كانتامي</p>
+          <p class="card__desc">أطباق يابانية صغيرة — الرياض، الملقا. منيو بأربع أقسام ومشروبات.</p>
+          <span class="card__go">افتح النموذج <span aria-hidden="true">←</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="card" href="tclinics/">
+          <span class="tag">عيادة</span>
+          <p class="card__name">Transparency Dental Clinics</p>
+          <p class="card__desc">شفافية لطب الأسنان — جدة. خدمات بأسعار، فريق، ونموذج حجز يفتح واتساب.</p>
+          <span class="card__go">افتح النموذج <span aria-hidden="true">←</span></span>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="sec" aria-labelledby="s-tpl">
+    <div class="sec__head">
+      <h2 id="s-tpl">قوالب جاهزة للبيع</h2>
+      <span class="sec__note">جاهز للتخصيص</span>
+    </div>
+    <ul class="cards">
+      <li>
+        <a class="card" href="https://sameh-gad.github.io/mirsad-dashboard/" target="_blank" rel="noopener">
+          <span class="tag">قالب لوحة تحكم</span>
+          <p class="card__name">مرصد</p>
+          <p class="card__desc">لوحة تحكم عربية RTL بجداول ورسوم، مبنية للعربية من الأول مش ترجمة.</p>
+          <span class="card__go">افتح القالب <span aria-hidden="true">←</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="card" href="https://github.com/Sameh-Gad/mirsad-dashboard" target="_blank" rel="noopener">
+          <span class="tag">كود</span>
+          <p class="card__name">مرصد — المستودع</p>
+          <p class="card__desc">الكود كامل على جيت هب، تقدر تنسخه وتعدّل عليه.</p>
+          <span class="card__go">افتح المستودع <span aria-hidden="true">←</span></span>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="sec" aria-labelledby="s-work">
+    <div class="sec__head">
+      <h2 id="s-work">مشاريعي</h2>
+      <span class="sec__note">مشاريع شغّالة</span>
+    </div>
+    <ul class="cards">
+      <li>
+        <a class="card" href="https://kasper-agency-template.vercel.app" target="_blank" rel="noopener">
+          <span class="tag">HTML / CSS</span>
+          <p class="card__name">Kasper</p>
+          <p class="card__desc">صفحة هبوط لوكالة، تصميم كامل بـ HTML و CSS من غير أي مكتبات.</p>
+          <span class="card__go">افتح المشروع <span aria-hidden="true">←</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="card" href="https://dashboard-five-henna-41.vercel.app/" target="_blank" rel="noopener">
+          <span class="tag">واجهة</span>
+          <p class="card__name">Qamar Dashboard</p>
+          <p class="card__desc">لوحة تحكم بواجهة عربية، جداول ورسوم وتبويبات.</p>
+          <span class="card__go">افتح المشروع <span aria-hidden="true">←</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="card" href="https://the-wild-oasis-seven-taupe.vercel.app/" target="_blank" rel="noopener">
+          <span class="tag">تطبيق</span>
+          <p class="card__name">The Wild Oasis</p>
+          <p class="card__desc">نظام إدارة فنادق: حجوزات وكابينات ولوحة تحكم.</p>
+          <span class="card__go">افتح المشروع <span aria-hidden="true">←</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="card" href="https://sameh-gad-portfolio.vercel.app/" target="_blank" rel="noopener">
+          <span class="tag">بورتفوليو</span>
+          <p class="card__name">Sameh Gad — Portfolio</p>
+          <p class="card__desc">موقعي الشخصي: أعمالي وخبرتي وطريقة التواصل.</p>
+          <span class="card__go">افتح الموقع <span aria-hidden="true">←</span></span>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <p>سامح جاد — واجهات ويب عربية. الصفحة دي بتتحدّث كل ما يخلص مشروع جديد.</p>
+  </div>
+</footer>
+</body>
+</html>
