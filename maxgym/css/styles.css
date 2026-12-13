@@ -432,6 +432,21 @@ body.nav-open .fab{opacity:0;visibility:hidden;pointer-events:none}
   .cls li{padding-block:.95rem}
 }
 
+/* ---------- شاشات قصيرة الارتفاع (لابتوب بزوم عالي / موبايل بالعرضي) ----------
+   الهيرو كان بياخد ارتفاعه من العرض بس، فالمحتوى كان بيطلع تحت الشاشة. */
+@media (min-width:821px) and (max-height:780px){
+  .hero{padding-block:clamp(18px,5vh,56px) clamp(22px,4vh,52px)}
+  .hero__in{gap:clamp(12px,2vh,28px)}
+  .hero h1{font-size:clamp(1.95rem,min(6.4vw,7.4vh),5rem)}
+  .hero__tag{margin-block-end:clamp(8px,1.6vh,16px);padding-block:.3rem;font-size:.72rem}
+  .hero__lede{margin-block-start:clamp(8px,1.6vh,16px);font-size:clamp(.95rem,min(1.3vw,2.3vh),1.18rem);line-height:1.7}
+  .hero__acts{margin-block-start:clamp(12px,2.4vh,24px);gap:.6rem 1.5rem}
+  .hero__acts .btn{padding-block:.7rem}
+  .hero__facts{margin-block-start:clamp(14px,2.6vh,30px)}
+  .hero__facts div{padding-block:clamp(8px,1.6vh,16px)}
+  .hero__facts dd{font-size:clamp(1.1rem,min(2.6vw,3.4vh),2rem)}
+}
+
 @media print{
   .hdr,.fab,.hero__acts,.join__acts,.scrim{display:none}
   body{background:#fff;color:#000}
