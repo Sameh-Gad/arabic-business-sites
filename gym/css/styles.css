@@ -105,7 +105,8 @@ address{font-style:normal}
     linear-gradient(to left,rgba(13,15,17,.2) 0%,rgba(13,15,17,.75) 46%,rgba(13,15,17,.97) 78%),
     linear-gradient(to top,rgba(13,15,17,.98) 2%,rgba(13,15,17,.2) 60%);
 }
-.hero__in{max-width:min(680px,100%);margin-inline-start:0}
+.hero__in{max-width:1180px;margin-inline:auto}
+.hero__tag,.hero h1,.hero__lede,.hero__acts,.hero__facts{max-width:680px;margin-inline-end:auto}
 .hero__tag{
   display:inline-block;margin-block-end:1.3rem;
   background:rgba(200,242,74,.14);border:1px solid rgba(200,242,74,.4);color:var(--lime);
