@@ -43,7 +43,11 @@
       </span>
     </a>
 
+    <div class="scrim" id="scrim" hidden></div>
     <nav class="nav" id="nav" aria-label="التنقل الرئيسي">
+      <button class="nav__close" id="navClose" type="button" aria-label="اقفل القائمة">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
       <ul>
         <li><a href="#services">الخدمات</a></li>
         <li><a href="#doctor">عن العيادة</a></li>
@@ -387,5 +391,6 @@
 </a>
 
 <script src="js/main.js?v=5" defer></script>
+  <script src="../drawer.js" defer></script>
 </body>
 </html>

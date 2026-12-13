@@ -30,7 +30,11 @@
       </span>
     </a>
 
+    <div class="scrim" id="scrim" hidden></div>
     <nav class="nav" id="nav" aria-label="التنقل الرئيسي">
+      <button class="nav__close" id="navClose" type="button" aria-label="اقفل القائمة">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
       <ul>
         <li><a href="#classes">الجدول</a></li>
         <li><a href="#trainers">المدربين</a></li>
@@ -51,6 +55,7 @@
   <section class="hero" id="top">
     <img class="hero__img" src="assets/g-hero.webp" width="1600" height="900" alt="صالة الأوزان في Max Gym: أرفف بارات وأثقال حديد" fetchpriority="high" decoding="async">
     <div class="wrap hero__in">
+      <div class="hero__txt">
       <p class="hero__tag">أول جلسة مجانًا · من غير أي التزام</p>
       <h1>قوّي جسمك<br><span class="hero__accent">على أصوله</span></h1>
       <p class="hero__lede">صالة أوزان كاملة، كلاسات كروس فيت وبوكس، ومدربين معتمدين بيمشوا معاك خطوة بخطوة. في Max Gym بنكتبلك برنامجك ونقيس تقدمك كل شهر.</p>
@@ -60,6 +65,7 @@
           ابدأ بجلسة مجانية
         </a>
         <a class="btn btn--outline" href="#classes">شوف جدول الكلاسات</a>
+      </div>
       </div>
       <dl class="hero__facts">
         <div><dt>البرنامج</dt><dd>لكل عضو</dd></div>
@@ -113,6 +119,7 @@
         </div>
 
         <div class="sched__body">
+          <div class="sched__head" aria-hidden="true"><span>الوقت</span><span>الكلاس والمدرب</span><span>المدة</span></div>
           <div class="day is-active" role="tabpanel" id="d6" aria-labelledby="t6" tabindex="0">
             <ul class="cls">
               <li><span class="cls__time">7:00 ص</span><div class="cls__info"><h3>حديد مفتوح</h3><p>كابتن كابتن قوة وتحمل · كل المستويات</p></div><span class="cls__tag">60 دقيقة</span></li>
@@ -232,7 +239,7 @@
         </li>
 
         <li class="plan plan--hot">
-          <p class="plan__flag">الأكثر اختيارًا</p>
+          <p class="plan__flag">مقترح</p>
           <h3>3 شهور</h3>
           <p class="plan__price"><span>1500</span> ج.م <small>· 500 ج.م في الشهر</small></p>
           <ul class="plan__list">
@@ -311,5 +318,6 @@
 </a>
 
 <script src="js/main.js" defer></script>
+  <script src="../drawer.js" defer></script>
 </body>
 </html>

@@ -16,45 +16,6 @@
     window.addEventListener('scroll', onScroll, { passive: true });
   }
 
-  /* ---------- قائمة الموبايل ---------- */
-  var burger = document.getElementById('burger');
-  var nav = document.getElementById('nav');
-
-  if (burger && nav) {
-    var setNav = function (open) {
-      burger.setAttribute('aria-expanded', String(open));
-      burger.setAttribute('aria-label', open ? 'اقفل القائمة' : 'افتح القائمة');
-      nav.classList.toggle('is-open', open);
-      document.body.style.overflow = open ? 'hidden' : '';
-      if (open) {
-        var first = nav.querySelector('a');
-        if (first) first.focus();
-      }
-    };
-
-    burger.addEventListener('click', function () {
-      setNav(burger.getAttribute('aria-expanded') !== 'true');
-    });
-
-    nav.addEventListener('click', function (e) {
-      if (e.target.closest('a') && window.matchMedia('(max-width: 820px)').matches) {
-        setNav(false);
-      }
-    });
-
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && burger.getAttribute('aria-expanded') === 'true') {
-        setNav(false);
-        burger.focus();
-      }
-    });
-
-    window.addEventListener('resize', function () {
-      if (window.innerWidth > 820 && burger.getAttribute('aria-expanded') === 'true') {
-        setNav(false);
-      }
-    });
-  }
 
   /* ---------- تبويبات المنيو ---------- */
   var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
