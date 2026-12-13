@@ -119,7 +119,7 @@ button{font:inherit;color:inherit}
   width:0;height:2px;background:var(--clay);transition:width .22s ease;
 }
 .nav ul a:hover::after{width:100%}
-.nav__cta{padding:.7rem 1.25rem;font-size:.9rem}
+.nav__cta{padding:.7rem 1.25rem;font-size:.9rem;flex:none}
 
 .burger{display:none;width:44px;height:44px;background:none;border:1.5px solid var(--line);border-radius:12px;padding:0;place-items:center;cursor:pointer}
 .burger span{display:block;width:19px;height:2px;background:var(--ink);margin:3.5px auto;transition:transform .22s ease,opacity .22s ease}
@@ -135,7 +135,7 @@ button{font:inherit;color:inherit}
   background:
     linear-gradient(to top,rgba(18,13,10,.94) 4%,rgba(18,13,10,.72) 38%,rgba(18,13,10,.18) 72%,rgba(18,13,10,.35) 100%);
 }
-.hero__in{padding-block:clamp(56px,10vw,110px);color:var(--cream);max-width:760px;margin-inline-start:0}
+.hero__in{padding-block:clamp(56px,10vw,110px);color:var(--cream);max-width:760px}
 .hero__kicker{
   display:inline-flex;align-items:center;gap:.6rem;
   font-size:.8rem;letter-spacing:.06em;font-weight:700;
@@ -348,6 +348,7 @@ button{font:inherit;color:inherit}
   .topbar__note{display:none}
   .topbar__in{justify-content:center}
   .hero{min-height:auto}
+  .hero__veil{background:linear-gradient(to top,rgba(18,13,10,.97) 8%,rgba(18,13,10,.9) 48%,rgba(18,13,10,.66) 80%,rgba(18,13,10,.5) 100%)}
   .hero__in{padding-block:clamp(56px,14vw,88px)}
   .hero__facts{flex-direction:column;gap:.5rem}
   .hero__facts li+li::before{display:none}

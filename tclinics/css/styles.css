@@ -109,7 +109,9 @@ blockquote{margin:0}
 .nav ul{display:flex;gap:1.4rem}
 .nav a{font-size:.94rem;font-weight:700;color:#2c4447;padding-block:.3rem;border-block-end:2px solid transparent;transition:color .18s ease,border-color .18s ease}
 .nav ul a:hover{color:var(--teal);border-color:var(--teal)}
-.nav__cta{padding:.72rem 1.3rem;font-size:.9rem}
+.nav__cta{padding:.72rem 1.3rem;font-size:.9rem;flex:none}
+.nav a.btn--solid{color:#fff}
+.nav a.btn--solid:hover{color:#fff}
 
 .burger{display:none;width:44px;height:44px;background:#fff;border:1.5px solid var(--line);border-radius:13px;padding:0;place-items:center;cursor:pointer}
 .burger span{display:block;width:19px;height:2px;background:var(--ink);margin:3.5px auto;transition:transform .22s ease,opacity .22s ease}
@@ -382,6 +384,7 @@ blockquote{margin:0}
   .hdr,.bar,.fab,.hero__acts,.form{display:none}
   body{background:#fff}
 }
+.quote__stars{color:#8a6a12}
 
 .brand__mark{display:grid;place-items:center}
 .brand__ini{font-family:inherit;font-size:1.02rem;font-weight:900;line-height:1;letter-spacing:.01em}
