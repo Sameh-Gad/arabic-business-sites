@@ -387,5 +387,5 @@ blockquote{margin:0}
 .quote__stars{color:#8a6a12}
 
 .brand__mark{display:grid;place-items:center}
-.brand__ini{font-family:inherit;font-size:1.02rem;font-weight:900;line-height:1;letter-spacing:.01em}
+.brand__ini{font-family:inherit;font-size:1.02rem;font-weight:900;line-height:1;letter-spacing:.01em;color:#fff}
 .ftr__demo{margin-block-start:.6rem;font-size:.72rem;line-height:1.7;opacity:.62}
