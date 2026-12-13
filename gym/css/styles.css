@@ -371,6 +371,7 @@ body.nav-open .fab{opacity:0;visibility:hidden;pointer-events:none}
 @media (max-width:1000px){
   .why__in{grid-template-columns:1fr 1fr}
   .coaches,.plans{grid-template-columns:1fr}
+  .plans .plan--hot{margin-block-start:16px}
   .coach__fig img{aspect-ratio:16/10}
   .join__in{grid-template-columns:1fr}
   .join__fig{order:-1}
@@ -415,6 +416,7 @@ body.nav-open .fab{opacity:0;visibility:hidden;pointer-events:none}
   .hero__facts{grid-template-columns:repeat(3,1fr);margin-block-start:var(--sp-5)}
   .hero__facts div{padding:var(--sp-3) var(--sp-2);align-items:center;text-align:center}
   .hero__facts dt{font-size:.7rem;line-height:1.5}
+  .hero__facts div:last-child{grid-column:auto;border-block-start:0;border-inline-start:1px solid var(--line-soft)}
   .hero__facts dd{font-size:1.3rem}
   .hero{padding-block-start:clamp(32px,9vw,60px)}
 }
