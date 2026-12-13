@@ -94,7 +94,7 @@
     };
 
     var cleanPhone = function (v) {
-      return String(v).replace(/[\s\-()]/g, '').replace(/^\+?20/, '0');
+      return String(v).replace(/[\s\-()]/g, '').replace(/^\+?966/, '0').replace(/^\+?20/, '0');
     };
 
     var validate = function () {
@@ -107,18 +107,18 @@
       } else setError('name', '');
 
       var phone = cleanPhone(fields.phone.el.value);
-      if (!/^01[0125][0-9]{8}$/.test(phone)) {
-        setError('phone', 'رقم الموبايل لازم يكون 11 رقم ويبدأ بـ 010 أو 011 أو 012 أو 015.');
+      if (!/^05[0-9]{8}$/.test(phone)) {
+        setError('phone', 'اكتب رقم جوال سعودي صحيح يبدأ بـ 05، مثال 0551234567.');
         firstBad = firstBad || fields.phone.el;
       } else setError('phone', '');
 
       if (!fields.service.el.value) {
-        setError('service', 'اختار الخدمة المطلوبة.');
+        setError('service', 'اختر الخدمة المطلوبة.');
         firstBad = firstBad || fields.service.el;
       } else setError('service', '');
 
       if (!fields.day.el.value) {
-        setError('day', 'اختار اليوم اللي يناسبك.');
+        setError('day', 'اختر اليوم المناسب لك.');
         firstBad = firstBad || fields.day.el;
       } else setError('day', '');
 
@@ -153,7 +153,7 @@
       var lines = [
         'أهلاً عيادة النور، عايز أحجز موعد.',
         'الاسم: ' + fields.name.el.value.trim(),
-        'الموبايل: ' + cleanPhone(fields.phone.el.value),
+        'الجوال: ' + cleanPhone(fields.phone.el.value),
         'الخدمة: ' + fields.service.el.value,
         'اليوم المفضل: ' + fields.day.el.value,
         'الفترة: ' + fields.time.el.value
