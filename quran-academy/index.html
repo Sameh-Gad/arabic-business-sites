@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noor Al-Qur'an Academy | One-to-one Qur'an lessons online</title>
+<meta name="description" content="Learn to read and memorise the Qur'an one-to-one with Ijazah-certified teachers. Free 30-minute trial, lessons in your timezone, fees in USD and GBP.">
+<meta name="theme-color" content="#0f3d34">
+<meta property="og:title" content="Noor Al-Qur'an Academy | One-to-one Qur'an lessons online">
+<meta property="og:description" content="One-to-one Qur'an and tajweed lessons for non-Arabic speakers. Free trial, teachers in your timezone.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230f3d34'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%23f6efe2' font-family='serif'%3E%D9%86%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#10241f; --ink-soft:#1b3a32; --cream:#f7f2e8; --cream-2:#efe6d5;
+  --green:#0f3d34; --green-dark:#0a2c26; --gold:#c8a25a; --muted:#5f6f68;
+  --line:rgba(16,36,31,.14); --wrap:1120px; --pad:clamp(16px,4vw,40px);
+  --r:14px; --r-lg:22px;
+  --font:"Tajawal","Noto Sans Arabic",system-ui,"Segoe UI",Tahoma,sans-serif;
+  --serif:"Amiri","Noto Naskh Arabic",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--font);font-size:clamp(16px,1vw,17px);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+h1,h2,h3{margin:0;line-height:1.2;font-weight:700}
+h1,h2{font-family:var(--serif);letter-spacing:0}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+.wrap{width:min(var(--wrap),100% - (var(--pad)*2));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(247,242,232,.94);backdrop-filter:blur(8px);border-block-end:1px solid var(--line)}
+.hdr__in{display:flex;align-items:center;gap:1rem;padding-block:.75rem}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700}
+.brand__mark{width:38px;height:38px;border-radius:11px;background:var(--green);color:var(--cream);display:grid;place-items:center;font-family:var(--serif);font-size:1.25rem}
+.brand__txt{display:flex;flex-direction:column;line-height:1.15}
+.brand__txt strong{font-size:1rem}
+.brand__txt small{color:var(--muted);font-size:.72rem;font-weight:500}
+.nav{margin-inline-start:auto;display:flex;align-items:center;gap:1.1rem}
+.nav ul{display:flex;gap:1.1rem}
+.nav a{font-size:.92rem;color:var(--ink-soft)}
+.nav a:hover{color:var(--green)}
+.nav a.btn--solid,.nav a.btn--solid:hover{color:var(--cream)}
+.lang{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .55rem;display:flex;gap:.15rem;font-size:.8rem;cursor:pointer}
+.lang b,.lang span{padding:.1rem .45rem;border-radius:999px}
+.lang b{background:var(--green);color:var(--cream)}
+.lang.on-ar b{background:transparent;color:inherit}
+.lang.on-ar span{background:var(--green);color:var(--cream)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border-radius:999px;padding:.75rem 1.25rem;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn--solid{background:var(--green);color:var(--cream)}
+.btn--solid:hover{background:var(--green-dark)}
+.btn--ghost{background:transparent;border-color:rgba(247,242,232,.5);color:var(--cream)}
+.btn--line{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn--wide{width:100%}
+.burger{display:none;margin-inline-start:auto;background:none;border:0;padding:.4rem;cursor:pointer}
+.burger span{display:block;width:22px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--green) 0%,#124a3f 55%,#0b2f29 100%);color:var(--cream);padding-block:clamp(48px,8vw,96px);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:60%;height:80%;background:radial-gradient(closest-side,rgba(200,162,90,.22),transparent);pointer-events:none}
+.hero__in{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1}
+.kicker{display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.hero h1{font-size:clamp(2rem,4.2vw,3.1rem);margin-block:.6rem .8rem}
+.hero p.lede{color:rgba(247,242,232,.86);font-size:clamp(1rem,1.2vw,1.1rem);max-width:46ch}
+.hero__acts{display:flex;flex-wrap:wrap;gap:.7rem;margin-block:1.6rem 1.2rem}
+.hero__facts{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;color:rgba(247,242,232,.78);font-size:.86rem}
+.hero__facts li{display:flex;align-items:center;gap:.4rem}
+.hero__facts li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.hero__card{background:rgba(255,255,255,.07);border:1px solid rgba(247,242,232,.18);border-radius:var(--r-lg);padding:1.2rem 1.25rem}
+.hero__card h3{font-size:1rem;margin-block-end:.6rem;color:var(--gold)}
+.tz{display:grid;gap:.45rem;font-size:.86rem}
+.tz div{display:flex;justify-content:space-between;gap:1rem;padding-block:.35rem;border-block-end:1px dashed rgba(247,242,232,.18)}
+.tz div:last-child{border:0}
+.tz span:last-child{color:rgba(247,242,232,.75)}
+
+/* sections */
+section{padding-block:clamp(44px,7vw,84px)}
+.sec-head{max-width:60ch;margin-block-end:2rem}
+.sec-head .kicker{color:var(--green)}
+.sec-head h2{font-size:clamp(1.5rem,2.6vw,2.1rem);margin-block:.4rem .5rem}
+.sec-head p{color:var(--muted)}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.2rem}
+.step b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--cream-2);color:var(--green);font-size:.9rem;margin-block-end:.6rem}
+.step h3{font-size:1.02rem;margin-block-end:.35rem}
+.step p{color:var(--muted);font-size:.9rem}
+
+.teachers{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.teacher{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.1rem;text-align:center}
+.avatar{width:64px;height:64px;border-radius:50%;margin:0 auto .6rem;background:var(--cream-2);color:var(--green);display:grid;place-items:center;font-family:var(--serif);font-size:1.5rem}
+.teacher h3{font-size:.98rem}
+.teacher small{display:block;color:var(--muted);font-size:.8rem;margin-block:.15rem .4rem}
+.teacher p{font-size:.85rem;color:var(--ink-soft)}
+
+.fees{background:var(--cream-2)}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.plan{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:1.3rem;display:flex;flex-direction:column;gap:.5rem}
+.plan--star{border-color:var(--green);box-shadow:0 18px 40px -28px rgba(15,61,52,.6)}
+.plan h3{font-size:1rem;color:var(--green)}
+.price{font-family:var(--serif);font-size:2rem;line-height:1;color:var(--ink)}
+.price small{font-family:var(--font);font-size:.8rem;color:var(--muted);font-weight:500}
+.plan ul{display:grid;gap:.35rem;font-size:.88rem;color:var(--ink-soft);margin-block:.4rem}
+.plan li::before{content:"✓";color:var(--green);margin-inline-end:.45rem;font-weight:700}
+.plan .btn{margin-block-start:auto}
+.note{font-size:.8rem;color:var(--muted);margin-block-start:1rem}
+
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.2rem}
+.review p{font-size:.92rem;color:var(--ink-soft)}
+.review footer{margin-block-start:.7rem;font-size:.82rem;color:var(--muted)}
+
+/* trial form */
+.trial{background:var(--green);color:var(--cream)}
+.trial__in{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,4vw,56px);align-items:start}
+.trial h2{font-size:clamp(1.5rem,2.6vw,2.1rem);margin-block-end:.6rem}
+.trial p{color:rgba(247,242,232,.82)}
+.form{background:rgba(255,255,255,.06);border:1px solid rgba(247,242,232,.2);border-radius:var(--r-lg);padding:1.25rem;display:grid;gap:.8rem}
+.field{display:grid;gap:.3rem}
+.field label{font-size:.82rem;color:rgba(247,242,232,.8)}
+.field input,.field select,.field textarea{
+  width:100%;padding:.65rem .8rem;border-radius:10px;border:1px solid rgba(247,242,232,.28);
+  background:rgba(255,255,255,.94);color:var(--ink);font:inherit;font-size:.95rem;
+}
+.field textarea{resize:vertical;min-height:64px}
+.form .btn--solid{background:var(--gold);color:#20180a}
+.form .btn--solid:hover{background:#d8b46f}
+.form .hint{font-size:.78rem;color:rgba(247,242,232,.65)}
+
+/* footer */
+.ftr{background:var(--green-dark);color:rgba(247,242,232,.75);padding-block:2.2rem 1.4rem;font-size:.86rem}
+.ftr__in{display:flex;flex-wrap:wrap;gap:1.4rem;justify-content:space-between;align-items:flex-start}
+.ftr strong{color:var(--cream)}
+.ftr a{color:var(--gold)}
+.ftr__demo{max-width:70ch;margin-block-start:1.2rem;font-size:.78rem;color:rgba(247,242,232,.55);border-block-start:1px solid rgba(247,242,232,.12);padding-block-start:.9rem}
+.fab{position:fixed;inset-inline-end:18px;inset-block-end:18px;width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 28px -10px rgba(0,0,0,.5);z-index:40}
+.fab svg{width:28px;height:28px;fill:#fff}
+
+/* RTL tweaks */
+html[dir="rtl"] .hero__in,html[dir="rtl"] .trial__in{direction:rtl}
+html[dir="rtl"] .plan li::before{margin-inline:0 0 .45rem}
+html[dir="rtl"] .brand__txt small{letter-spacing:0}
+
+@media (max-width:900px){
+  .hero__in,.trial__in{grid-template-columns:1fr}
+  .teachers,.plans,.reviews,.steps{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .hdr{backdrop-filter:none;background:var(--cream)}
+  .nav{position:fixed;inset:0;height:100vh;overflow:auto;background:var(--cream);flex-direction:column;justify-content:center;gap:1.4rem;padding:2rem;transform:translateY(-100%);transition:transform .25s ease;z-index:60}
+  .nav.is-open{transform:translateY(0)}
+  .nav ul{flex-direction:column;align-items:center;gap:1.1rem;font-size:1.1rem}
+  .burger{display:block;position:relative;z-index:70}
+  .teachers,.plans,.reviews,.steps{grid-template-columns:1fr}
+  .hero__card{margin-block-start:.5rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="brand" href="#top">
+      <span class="brand__mark" aria-hidden="true">ن</span>
+      <span class="brand__txt">
+        <strong data-en="Noor Al-Qur'an Academy" data-ar="أكاديمية نور القرآن">Noor Al-Qur'an Academy</strong>
+        <small data-en="Online Qur'an &amp; Arabic · one to one" data-ar="قرآن وعربية أونلاين · فردي">Online Qur'an &amp; Arabic · one to one</small>
+      </span>
+    </a>
+    <button class="lang" id="lang" type="button" aria-label="Switch language">
+      <b>EN</b><span>ع</span>
+    </button>
+    <nav class="nav" id="nav">
+      <ul>
+        <li><a href="#how" data-en="How it works" data-ar="إزاي بنشتغل">How it works</a></li>
+        <li><a href="#teachers" data-en="Teachers" data-ar="المعلمون">Teachers</a></li>
+        <li><a href="#fees" data-en="Fees" data-ar="الأسعار">Fees</a></li>
+        <li><a href="#reviews" data-en="Reviews" data-ar="آراء الطلبة">Reviews</a></li>
+      </ul>
+      <a class="btn btn--solid" href="#trial" data-en="Book a free trial" data-ar="احجز حصة تجريبية">Book a free trial</a>
+    </nav>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero__in">
+      <div>
+        <p class="kicker" data-en="For non-Arabic speakers" data-ar="لغير الناطقين بالعربية">For non-Arabic speakers</p>
+        <h1 data-en="Learn to read the Qur'an, one to one, from your own home"
+            data-ar="اتعلم تقرا القرآن فردي، من بيتك">Learn to read the Qur'an, one to one, from your own home</h1>
+        <p class="lede" data-en="Ijazah-certified teachers, 30-minute classes, and a time that fits your week — whether you are in London, Toronto, Dubai or Kuala Lumpur. Start with a free trial and no card."
+           data-ar="معلمون مجازون، حصص ٣٠ دقيقة، ومواعيد تناسب أسبوعك — سواء كنت في لندن أو تورونتو أو دبي أو كوالالمبور. ابدأ بحصة تجريبية مجانية من غير كارت.">Ijazah-certified teachers, 30-minute classes, and a time that fits your week — whether you are in London, Toronto, Dubai or Kuala Lumpur. Start with a free trial and no card.</p>
+        <div class="hero__acts">
+          <a class="btn btn--solid" href="#trial" data-en="Book a free 30-minute trial" data-ar="احجز حصة تجريبية ٣٠ دقيقة">Book a free 30-minute trial</a>
+          <a class="btn btn--ghost" href="#fees" data-en="See fees in USD &amp; GBP" data-ar="شوف الأسعار بالدولار والجنيه">See fees in USD &amp; GBP</a>
+        </div>
+        <ul class="hero__facts">
+          <li data-en="1-to-1, never a group call" data-ar="فردي، مش جروب">1-to-1, never a group call</li>
+          <li data-en="Male &amp; female teachers" data-ar="معلمون ومعلمات">Male &amp; female teachers</li>
+          <li data-en="Cancel any time" data-ar="تقدر توقف في أي وقت">Cancel any time</li>
+        </ul>
+      </div>
+      <aside class="hero__card">
+        <h3 data-en="Lesson times in your zone" data-ar="مواعيد الحصص في توقيتك">Lesson times in your zone</h3>
+        <div class="tz">
+          <div><span>London</span><span dir="ltr">09:00 – 21:00</span></div>
+          <div><span>New York</span><span dir="ltr">14:00 – 23:00</span></div>
+          <div><span>Toronto</span><span dir="ltr">14:00 – 23:00</span></div>
+          <div><span>Dubai</span><span dir="ltr">11:00 – 23:00</span></div>
+          <div><span>Kuala Lumpur</span><span dir="ltr">15:00 – 23:00</span></div>
+        </div>
+        <p class="note" style="color:rgba(247,242,232,.6)" data-en="Sample hours for this demo page." data-ar="مواعيد للعرض فقط في النموذج.">Sample hours for this demo page.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="kicker" data-en="How it works" data-ar="إزاي بنشتغل">How it works</p>
+        <h2 data-en="Three steps, and the first one is free" data-ar="ثلاث خطوات، وأولها مجاني">Three steps, and the first one is free</h2>
+        <p data-en="No long forms and no placement test. You tell us where you are and what you want to reach, and we put you with the right teacher." data-ar="مفيش فورمات طويلة ولا امتحان تحديد مستوى. بتقولنا إنت فين وعايز توصل لإيه، وإحنا نحطك مع المعلم المناسب.">No long forms and no placement test. You tell us where you are and what you want to reach, and we put you with the right teacher.</p>
+      </header>
+      <div class="steps">
+        <div class="step">
+          <b>1</b>
+          <h3 data-en="Book a free trial" data-ar="احجز حصة تجريبية">Book a free trial</h3>
+          <p data-en="30 minutes on WhatsApp or Zoom, at a time you choose. We listen to your reading and tell you honestly where you stand." data-ar="٣٠ دقيقة على واتساب أو زوم، في الوقت اللي تختاره. بنسمع قراءتك ونقولك بصراحة إنت فين.">30 minutes on WhatsApp or Zoom, at a time you choose. We listen to your reading and tell you honestly where you stand.</p>
+        </div>
+        <div class="step">
+          <b>2</b>
+          <h3 data-en="Pick your plan" data-ar="اختار خطتك">Pick your plan</h3>
+          <p data-en="Four or eight classes a month, paid in USD or GBP. Same teacher every week, same slot, so it becomes a habit." data-ar="٤ أو ٨ حصص في الشهر، بالدولار أو الجنيه الإسترليني. نفس المعلم كل أسبوع ونفس الميعاد، عشان يبقى عادة.">Four or eight classes a month, paid in USD or GBP. Same teacher every week, same slot, so it becomes a habit.</p>
+        </div>
+        <div class="step">
+          <b>3</b>
+          <h3 data-en="Start reading" data-ar="ابدأ القراءة">Start reading</h3>
+          <p data-en="Qa'idah, tajweed, memorisation or fluent recitation — a clear track with a target for each month, and a short report for your family." data-ar="قاعدة نورانية، تجويد، تحفيظ، أو قراءة بطلاقة — مسار واضح بهدف لكل شهر، وتقرير قصير لأهل الطالب.">Qa'idah, tajweed, memorisation or fluent recitation — a clear track with a target for each month, and a short report for your family.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="teachers" style="background:var(--cream-2)">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="kicker" data-en="Teachers" data-ar="المعلمون">Teachers</p>
+        <h2 data-en="Who you will actually be reading with" data-ar="مين اللي هتقرا معاه فعلاً">Who you will actually be reading with</h2>
+        <p data-en="Every teacher is interviewed, tested on recitation, and teaches in English or Arabic. Sample profiles for this demo." data-ar="كل معلم بيتقابل ويتختبر في التلاوة، وبيشرح بالإنجليزي أو العربي. الملفات دي نماذج للعرض.">Every teacher is interviewed, tested on recitation, and teaches in English or Arabic. Sample profiles for this demo.</p>
+      </header>
+      <div class="teachers">
+        <article class="teacher">
+          <div class="avatar">أ</div>
+          <h3 data-en="Sheikh Ahmed" data-ar="الشيخ أحمد">Sheikh Ahmed</h3>
+          <small data-en="Ijazah · Hafs 'an 'Asim" data-ar="إجازة · حفص عن عاصم">Ijazah · Hafs 'an 'Asim</small>
+          <p data-en="Al-Azhar graduate. 9 years teaching adults to read from the beginning." data-ar="خريج الأزهر. ٩ سنين في تعليم الكبار القراءة من الأول.">Al-Azhar graduate. 9 years teaching adults to read from the beginning.</p>
+        </article>
+        <article class="teacher">
+          <div class="avatar">م</div>
+          <h3 data-en="Ustadha Mariam" data-ar="الأستاذة مريم">Ustadha Mariam</h3>
+          <small data-en="Tajweed · women &amp; children" data-ar="تجويد · نساء وأطفال">Tajweed · women &amp; children</small>
+          <p data-en="Teaches sisters and young children, with a gentle pace and clear correction." data-ar="بتدرّس الأخوات والأطفال الصغار، بإيقاع هادي وتصحيح واضح.">Teaches sisters and young children, with a gentle pace and clear correction.</p>
+        </article>
+        <article class="teacher">
+          <div class="avatar">ي</div>
+          <h3 data-en="Sheikh Yusuf" data-ar="الشيخ يوسف">Sheikh Yusuf</h3>
+          <small data-en="Hifz · Arabic for beginners" data-ar="تحفيظ · عربية للمبتدئين">Hifz · Arabic for beginners</small>
+          <p data-en="Memorisation plans with daily revision, plus the Arabic you need to understand what you read." data-ar="خطط تحفيظ بمراجعة يومية، مع العربية اللي تحتاجها تفهم اللي بتقراه.">Memorisation plans with daily revision, plus the Arabic you need to understand what you read.</p>
+        </article>
+        <article class="teacher">
+          <div class="avatar">خ</div>
+          <h3 data-en="Ustadha Khadija" data-ar="الأستاذة خديجة">Ustadha Khadija</h3>
+          <small data-en="New Muslims · slow track" data-ar="جدد · مسار بطيء">New Muslims · slow track</small>
+          <p data-en="For anyone starting from zero, including reading the letters for the first time." data-ar="لأي حد بيبدأ من الصفر، حتى لو أول مرة يقرا الحروف.">For anyone starting from zero, including reading the letters for the first time.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="fees" id="fees">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="kicker" data-en="Fees" data-ar="الأسعار">Fees</p>
+        <h2 data-en="Clear prices, no registration fee" data-ar="أسعار واضحة، ومن غير رسوم تسجيل">Clear prices, no registration fee</h2>
+        <p data-en="Priced per month. USD for North America and the Gulf, GBP for the UK. Sample fees for this demo page." data-ar="السعر شهري. دولار لأمريكا الشمالية والخليج، وجنيه إسترليني لبريطانيا. الأسعار للعرض في النموذج.">Priced per month. USD for North America and the Gulf, GBP for the UK. Sample fees for this demo page.</p>
+      </header>
+      <div class="plans">
+        <article class="plan">
+          <h3 data-en="Free trial" data-ar="تجريبية مجانية">Free trial</h3>
+          <p class="price">$0</p>
+          <ul>
+            <li data-en="One 30-minute class" data-ar="حصة واحدة ٣٠ دقيقة">One 30-minute class</li>
+            <li data-en="Reading assessment" data-ar="تقييم قراءة">Reading assessment</li>
+            <li data-en="A written plan after" data-ar="خطة مكتوبة بعدها">A written plan after</li>
+          </ul>
+          <a class="btn btn--line" href="#trial" data-en="Start here" data-ar="ابدأ من هنا">Start here</a>
+        </article>
+        <article class="plan plan--star">
+          <h3 data-en="4 classes a month" data-ar="٤ حصص شهريًا">4 classes a month</h3>
+          <p class="price">$48 <small data-en="/ month · £38 in the UK" data-ar="/ شهر · ٣٨£ في بريطانيا">/ month · £38 in the UK</small></p>
+          <ul>
+            <li data-en="Four 30-minute 1-to-1 classes" data-ar="أربع حصص فردية ٣٠ دقيقة">Four 30-minute 1-to-1 classes</li>
+            <li data-en="Same teacher every week" data-ar="نفس المعلم كل أسبوع">Same teacher every week</li>
+            <li data-en="Monthly progress note" data-ar="تقرير تقدم شهري">Monthly progress note</li>
+          </ul>
+          <a class="btn btn--solid" href="#trial" data-en="Book this plan" data-ar="احجز الخطة دي">Book this plan</a>
+        </article>
+        <article class="plan">
+          <h3 data-en="8 classes a month" data-ar="٨ حصص شهريًا">8 classes a month</h3>
+          <p class="price">$88 <small data-en="/ month · £70 in the UK" data-ar="/ شهر · ٧٠£ في بريطانيا">/ month · £70 in the UK</small></p>
+          <ul>
+            <li data-en="Eight 30-minute 1-to-1 classes" data-ar="ثماني حصص فردية ٣٠ دقيقة">Eight 30-minute 1-to-1 classes</li>
+            <li data-en="Hifz plan with revision" data-ar="خطة تحفيظ بمراجعة">Hifz plan with revision</li>
+            <li data-en="WhatsApp support between classes" data-ar="متابعة على واتساب بين الحصص">WhatsApp support between classes</li>
+          </ul>
+          <a class="btn btn--line" href="#trial" data-en="Book this plan" data-ar="احجز الخطة دي">Book this plan</a>
+        </article>
+      </div>
+      <p class="note" data-en="Payment is by card or bank transfer through a secure link we send after the trial. Sample page — the payment link here is a placeholder." data-ar="الدفع بالكارت أو التحويل البنكي من خلال لينك آمن بنبعته بعد الحصة التجريبية. الصفحة دي نموذج — لينك الدفع هنا شكلي.">Payment is by card or bank transfer through a secure link we send after the trial. Sample page — the payment link here is a placeholder.</p>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="kicker" data-en="Reviews" data-ar="آراء الطلبة">Reviews</p>
+        <h2 data-en="What students say" data-ar="الطلبة بيقولوا إيه">What students say</h2>
+      </header>
+      <div class="reviews">
+        <blockquote class="review">
+          <p data-en="“I had tried apps for two years and still could not read a page. After four months with Ustadha Mariam I read aloud to my mother.”" data-ar="«جربت تطبيقات سنتين ولسه مش قادر أقرا صفحة. بعد أربع شهور مع الأستاذة مريم قريت بصوت عالي لأمي.»">“I had tried apps for two years and still could not read a page. After four months with Ustadha Mariam I read aloud to my mother.”</blockquote>
+          <footer>Yasmin, <span data-en="Toronto" data-ar="تورونتو">Toronto</span> · <span data-en="sample review" data-ar="رأي نموذجي">sample review</span></footer>
+        </blockquote>
+        <blockquote class="review">
+          <p data-en="“The 30 minutes go fast. My teacher remembers exactly where we stopped and what I got wrong last week.”" data-ar="«النص ساعة بتعدي بسرعة. المعلم فاكر وقفنا فين وإيه اللي غلطت فيه الأسبوع اللي فات.»">“The 30 minutes go fast. My teacher remembers exactly where we stopped and what I got wrong last week.”</blockquote>
+          <footer>Bilal, <span data-en="Birmingham" data-ar="برمنجهام">Birmingham</span> · <span data-en="sample review" data-ar="رأي نموذجي">sample review</span></footer>
+        </blockquote>
+        <blockquote class="review">
+          <p data-en="“I booked for my son and ended up joining the class myself. Both of us now have our own slot.”" data-ar="«حجزت لابني وفي الآخر دخلت الحصة معاه. دلوقتي كل واحد فينا ليه ميعاده.»">“I booked for my son and ended up joining the class myself. Both of us now have our own slot.”</blockquote>
+          <footer>Ahmed, <span data-en="Dubai" data-ar="دبي">Dubai</span> · <span data-en="sample review" data-ar="رأي نموذجي">sample review</span></footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="trial" id="trial">
+    <div class="wrap trial__in">
+      <div>
+        <p class="kicker" data-en="Free trial" data-ar="حصة تجريبية">Free trial</p>
+        <h2 data-en="Send us three things and we will find your slot" data-ar="ابعتلنا تلات حاجات وإحنا نلاقيلك ميعاد">Send us three things and we will find your slot</h2>
+        <p data-en="Your name, your level, and the time zone you are in. We reply on WhatsApp within a few hours with two or three slots to choose from." data-ar="اسمك، مستواك، والتوقيت اللي إنت فيه. بنرد على واتساب في خلال ساعات بموعدين أو تلاتة تختار منهم.">Your name, your level, and the time zone you are in. We reply on WhatsApp within a few hours with two or three slots to choose from.</p>
+      </div>
+      <form class="form" id="trialForm">
+        <div class="field">
+          <label for="f-name" data-en="Your name" data-ar="اسمك">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="f-level" data-en="Where are you now?" data-ar="إنت فين دلوقتي؟">Where are you now?</label>
+          <select id="f-level" name="level">
+            <option value="Starting from the letters">Starting from the letters</option>
+            <option value="I read slowly">I read slowly</option>
+            <option value="I read, but tajweed needs work">I read, but tajweed needs work</option>
+            <option value="Memorising (hifz)">Memorising (hifz)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-tz" data-en="Your time zone" data-ar="توقيتك">Your time zone</label>
+          <select id="f-tz" name="tz">
+            <option>Europe/London</option>
+            <option>America/New_York</option>
+            <option>America/Toronto</option>
+            <option>Asia/Dubai</option>
+            <option>Asia/Karachi</option>
+            <option>Asia/Kuala_Lumpur</option>
+            <option>Asia/Jakarta</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-when" data-en="Best time for you" data-ar="أحسن وقت ليك">Best time for you</label>
+          <input id="f-when" name="when" type="text" placeholder="e.g. weekdays after 7pm">
+        </div>
+        <button class="btn btn--solid btn--wide" type="submit" data-en="Send on WhatsApp" data-ar="ابعت على واتساب">Send on WhatsApp</button>
+        <p class="hint" data-en="Opens WhatsApp with your message ready. No payment details asked here." data-ar="بيفتح واتساب والرسالة جاهزة. مش بنطلب أي بيانات دفع هنا.">Opens WhatsApp with your message ready. No payment details asked here.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__in">
+      <div>
+        <strong data-en="Noor Al-Qur'an Academy" data-ar="أكاديمية نور القرآن">Noor Al-Qur'an Academy</strong>
+        <p data-en="One-to-one Qur'an, tajweed and Arabic for non-Arabic speakers." data-ar="قرآن وتجويد وعربية فردي لغير الناطقين بالعربية.">One-to-one Qur'an, tajweed and Arabic for non-Arabic speakers.</p>
+      </div>
+      <div>
+        <p><a href="#trial" data-en="Book a free trial" data-ar="احجز حصة تجريبية">Book a free trial</a></p>
+        <p><a href="#fees" data-en="Fees" data-ar="الأسعار">Fees</a></p>
+        <p><a href="https://wa.me/447000000000" target="_blank" rel="noopener">WhatsApp: +44 7000 000000</a></p>
+      </div>
+    </div>
+    <p class="ftr__demo" data-en="Demo page. The academy name, teachers, reviews, fees and the phone number are placeholders for this sample; nothing here is a real school. Built as a template for online Qur'an academies teaching non-Arabic speakers."
+       data-ar="صفحة نموذج. اسم الأكاديمية والمعلمين والآراء والأسعار ورقم التليفون كلها بيانات شكلية للنموذج، ومفيش مدرسة حقيقية هنا. الصفحة معمولة كقالب لأكاديميات تحفيظ أونلاين بتدرّس لغير الناطقين بالعربية.">Demo page. The academy name, teachers, reviews, fees and the phone number are placeholders for this sample; nothing here is a real school. Built as a template for online Qur'an academies teaching non-Arabic speakers.</p>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/447000000000" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3zm4.6 12.3c-.2.6-1.2 1.1-1.7 1.1-.5 0-1.9-.3-3.6-1.8-1.7-1.5-2.2-2.7-2.3-3.2-.1-.5.3-1.4.8-1.7.2-.1.4-.1.6-.1h.4c.2 0 .3.1.5.4l.6 1.3c.1.2 0 .4-.1.5l-.4.5c-.1.1-.2.3-.1.4.2.4.6 1 1.1 1.4.5.4 1 .6 1.2.7.2 0 .3 0 .4-.1l.6-.6c.1-.1.3-.2.4-.1l1.3.7c.2.1.3.2.3.4s0 .6-.1.9z"/></svg>
+</a>
+
+<script>
+(function(){
+  var langBtn = document.getElementById('lang');
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  var form = document.getElementById('trialForm');
+  var WA = '447000000000';
+  var current = 'en';
+
+  function setLang(lang){
+    current = lang;
+    document.documentElement.lang = (lang === 'ar') ? 'ar' : 'en';
+    document.documentElement.dir  = (lang === 'ar') ? 'rtl' : 'ltr';
+    document.querySelectorAll('[data-en]').forEach(function(el){
+      var v = el.getAttribute('data-' + lang);
+      if (v) el.textContent = v;
+    });
+    langBtn.classList.toggle('on-ar', lang === 'ar');
+    try { localStorage.setItem('lang', lang); } catch(e){}
+  }
+  langBtn.addEventListener('click', function(){ setLang(current === 'en' ? 'ar' : 'en'); });
+
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('is-open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){ nav.classList.remove('is-open'); burger.setAttribute('aria-expanded','false'); });
+  });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name  = (document.getElementById('f-name').value || '').trim();
+    var level = document.getElementById('f-level').value;
+    var tz    = document.getElementById('f-tz').value;
+    var when  = (document.getElementById('f-when').value || '').trim();
+    var msg = 'Free trial request\n'
+            + 'Name: ' + (name || '-') + '\n'
+            + 'Level: ' + level + '\n'
+            + 'Time zone: ' + tz + '\n'
+            + (when ? ('Best time: ' + when + '\n') : '')
+            + 'Sent from the website.';
+    window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+  });
+
+  try {
+    var saved = localStorage.getItem('lang');
+    if (saved === 'ar') setLang('ar');
+  } catch(e){}
+})();
+</script>
+</body>
+  </html>
